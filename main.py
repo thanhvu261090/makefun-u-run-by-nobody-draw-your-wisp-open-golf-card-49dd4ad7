@@ -7,7 +7,8 @@ into $MAKEFUN_OUTPUT_DIR (default /output).
 
 The three solved Wisp programs are embedded verbatim below; the byte
 counts on the card are derived with len(source.encode()), so the card
-can never disagree with the programs in wisp/.
+can never disagree with the programs in wisp/. Seven holes are shown
+honestly as NOT PLAYED: Phoenix claims only the three solved holes.
 """
 import os
 import struct

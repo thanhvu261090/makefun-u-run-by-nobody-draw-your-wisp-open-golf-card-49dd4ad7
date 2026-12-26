@@ -76,6 +76,12 @@ MAKEFUN_OUTPUT_DIR=/tmp/out python3 -P -s main.py
   `main.py`.
 - `LICENSE` — MIT.
 
+## Reading the card
+
+- Big numerals are Phoenix's byte counts; par sits beside each hole.
+- The totals pill reads 1073 bytes against par 719: +354 over par.
+- Muted NOT PLAYED rows are deliberate — no invented scores.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
